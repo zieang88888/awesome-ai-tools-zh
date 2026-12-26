@@ -36,6 +36,7 @@
 - [搜狗听写](https://dictation.sogou.com) — 搜狗语音听写工具｜免费｜官网
 - [微信语音转文字](https://weixin.qq.com) — 微信内置语音转文字｜免费｜官网
 - [Otter.ai](https://otter.ai) — AI 会议语音转写｜免费+付费｜官网
+- [智音文记](https://www.voice2note.com) - 纯网页端音视频与播客 AI 学习笔记平台，支持公开链接解析、免插件录制电脑声音自动转写、思维导图、PPT 讲稿与免费公众号排版 | 免费+付费 | 官网
 
 ## AI 音乐生成
 
