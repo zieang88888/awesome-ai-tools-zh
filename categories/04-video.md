@@ -62,3 +62,4 @@
 - [Kapwing](https://www.kapwing.com) — 在线视频编辑与协作｜免费+付费｜官网
 - [OpenShot](https://www.openshot.org) — 开源免费视频编辑软件｜开源｜官网
 - [Shotcut](https://www.shotcut.org) — 开源免费视频编辑软件｜开源｜官网
+- [净影 VidTidy](https://vidtidy.cn) — 在线 AI 视频工具：消除字幕/水印、文案提取、高清修复、AI 鉴伪等十三大工具｜免费+付费（注册送 50 积分）｜官网
